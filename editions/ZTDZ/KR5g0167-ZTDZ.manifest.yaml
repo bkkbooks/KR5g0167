@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5g0167/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5g0167/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 上清高上金元羽章玉清隱書經
+  date: '2015-08-29 02:59:28.615720'
+  source:
+    repository: kanripo
+    path: KR5g0167
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5g0167_000-ZTDZ.yaml, hash: 'sha256:f59f8a347bfd9055817032fb72e7b3bbd6647e9b101c049df9da7a6875be5386'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5g0167_000-ZTDZ.markers.yaml, hash: 'sha256:b9e55a0c1fa3b32a42369a3f27e7f8559057ac636b10296d63bd902cf64cefea'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5g0167_SJB_000-330773a
+    span:
+    - body
+    - 0
+    - 7333
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:1fd5a96020373843834e4fb246df6e60e97d5ba9f0d86b30045fe6400cf6a66a
